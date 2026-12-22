@@ -1,0 +1,14 @@
+# MkDocs build output
+/site/
+/.cache/
+
+# Python virtual environments
+/.venv/
+/venv/
+/__pycache__/
+
+# Environment & editors
+.env
+.DS_Store
+.idea/
+.vscode/
