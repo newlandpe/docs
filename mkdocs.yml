@@ -86,6 +86,16 @@ nav:
       - PMMP API & Events: xauth/developers/pmmp-api.md
       - Java API & Events: xauth/developers/java-api.md
     - Migration (v1 to v2): xauth/migration.md
+  - Server Plugins:
+    - Overview: plugins/index.md
+    - BindingManager: plugins/binding-manager.md
+    - LoginNotify: plugins/login-notify.md
+    - CaptchaLogin: plugins/captcha-login.md
+    - LanguageManager: plugins/language-manager.md
+    - ServerSelector: plugins/server-selector.md
+    - PrometheusExporter: plugins/prometheus-exporter.md
+    - AdvancedInventory: plugins/advanced-inventory.md
+    - WebAuth (PoC): plugins/web-auth.md
 
 markdown_extensions:
   - admonition
