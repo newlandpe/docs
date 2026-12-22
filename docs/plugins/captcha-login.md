@@ -43,8 +43,8 @@ If `imagettftext` is `false`, set `use-freetype: false` in `config.yml` or insta
 | `captcha-failure-action` | `"kick"` | `"kick"` or `"regenerate_captcha"`. |
 | `captcha-display-mode` | `"always"` | `"always"`, `"unregistered_only"`, `"on_failed_login"`, `"on_ip_change"`, `"permission_based"`. |
 | `failed-login-attempts-threshold` | `3` | Threshold for `on_failed_login`. |
-| `force-captcha-on-failure` | `true` | Trigger captcha immediately on threshold (note: XAuth v2 does not pause its kick timer or dismiss open forms from plugins). |
-| `restart-xauth-kick-timer` | `true` | Legacy setting kept for compatibility (unused with XAuth v2). |
+| `force-captcha-on-failure` | `true` | Cancel `PlayerAuthenticationFailedEvent` (non-fatal only), pause XAuth's kick timer, trigger captcha immediately, and reprompt login after completion. |
+| `restart-xauth-kick-timer` | `true` | Restart XAuth's login kick timer after solving a forced manual captcha. |
 
 ## Permissions
 

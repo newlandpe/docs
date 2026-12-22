@@ -16,6 +16,15 @@ if ($api !== null) {
 }
 ```
 
+Additional flow & prompt helpers on `XAuthAPI`:
+
+- `registerAuthenticationStep(AuthenticationStep $step): void`
+- `completeAuthenticationStep(Player $player, string $stepId): void`
+- `skipAuthenticationStep(Player $player, string $stepId): void`
+- `cancelLoginTimeout(Player $player): void` — pause the active login kick timer (e.g., while showing a manual captcha).
+- `restartLoginTimeout(Player $player): void` — cancel any existing timer and restart `session.login-timeout`.
+- `repromptPlayer(Player $player): void` — resend the active prompt (`require_password`, `require_register`, or `require_totp`) using forms/titles/messages.
+
 ## Events (`Newlandpe\XAuth\Domain\Event`)
 
 | Event | Cancellable | Key Methods & Notes |
@@ -23,7 +32,7 @@ if ($api !== null) {
 | `PlayerPreAuthenticateEvent` | Yes (`disallow(?string $kickMessage = null)`) | `getPlayer()`, `getLoginType()` (`LOGIN_TYPE_MANUAL`, `LOGIN_TYPE_AUTO`, `LOGIN_TYPE_REGISTRATION`), `getKickMessage()`. Do **not** use for adding auth steps — use `AuthenticationStep` instead. |
 | `PlayerAuthenticateEvent` | No | `getPlayer()`, `getLoginType()` (`'manual'`, `'auto'`, `'registration'`). Fired after session caching, state restore, and visibility update. |
 | `PlayerRegisterEvent` | No | `getPlayer()`. Fired right before `PlayerAuthenticateEvent` on registration. |
-| `PlayerAuthenticationFailedEvent` | No | `getPlayer()`, `getFailedAttempts()`. Fired on failed auth step or `xauthd` error status. |
+| `PlayerAuthenticationFailedEvent` | Yes (non-fatal only) | `getPlayer()`, `getFailedAttempts()`. Cancelling suppresses the error message / automatic form reopen for non-fatal failures (account lockouts & rate limits still kick). |
 | `PlayerDeauthenticateEvent` | No | `getPlayer()`, `isQuit()`. Fired on `/logout`, `/xauth status end`, or disconnect. |
 | `PlayerAuthActionEvent` | Yes (see note below) | `getPlayer()`, `getActionType()`. **Inverted semantics for `ACTION_COMMAND`!** |
 | `PlayerStateSaveEvent` | No | `getPlayer()`, `getState()` (read-only `PlayerState` clone). |
