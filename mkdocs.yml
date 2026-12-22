@@ -51,6 +51,13 @@ nav:
   - XAuth Ecosystem:
     - Overview: xauth/index.md
     - Quickstart: xauth/quickstart.md
+    - Core Daemon (xauthd):
+      - Installation & Deployment: xauth/daemon/installation.md
+      - Configuration (xauthd.toml): xauth/daemon/configuration.md
+      - CLI Reference: xauth/daemon/cli.md
+      - Auth Flows: xauth/daemon/auth-flows.md
+      - Web Server & Templates: xauth/daemon/web-templates.md
+      - Cluster Mode (Redis): xauth/daemon/clustering.md
     - Migration (v1 to v2): xauth/migration.md
 
 markdown_extensions:
