@@ -10,8 +10,8 @@ Recommended production lobby stack combining centralized authentication, Telegra
 4. **`LoginNotify`** (Telegram alerts for logins and failed attempts)
 5. **`ServerSelector`** (WaterdogPE compass + form, gated by `PlayerAuthenticateEvent`)
 
-!!! note "About `CaptchaLogin`"
-    `CaptchaLogin` still targets the legacy `Luthfi\XAuth` (v1.x) API and is omitted from this v2 recipe until updated.
+!!! tip "Optional `CaptchaLogin`"
+    To require a map captcha before registration/login, install `CaptchaLogin` + `ImageOnMap` and add `"captcha_login"` to `register_chain` or `login_chain` in `xauthd.toml`. Ensure `session.login-timeout` covers `captcha-timeout-seconds`.
 
 ## 1. `xauthd.toml`
 

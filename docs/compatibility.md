@@ -50,7 +50,7 @@ All 7 bridges require `xauth-pmmp` v2 and their respective target plugin:
 | --- | --- | --- | --- | --- |
 | [`BindingManager`](https://github.com/newlandpe/BindingManager) | PMMP `5.0.0` | `softdepend: [XAuth]` | Active | Run Telegram long-polling on **one** server per bot token |
 | [`LoginNotify`](https://github.com/newlandpe/LoginNotify) | PMMP `5.0.0` | `depend: [BindingManager]`, `softdepend: [XAuth]` | Active | Falls back to `PlayerLoginEvent` without XAuth |
-| [`CaptchaLogin`](https://github.com/newlandpe/CaptchaLogin) | PMMP `5.0.0` | `depend: [ImageOnMap, XAuth]`, PHP `gd` (+ FreeType) | Legacy API | Targets legacy `Luthfi\XAuth` v1.x API, not `xauth-pmmp` v2.0 |
+| [`CaptchaLogin`](https://github.com/newlandpe/CaptchaLogin) | PMMP `5.0.0` | `depend: [ImageOnMap, XAuth]`, PHP `gd` (+ FreeType) | Active | Registers `captcha_login` step with `xauth-pmmp` v2.0 |
 | [`LanguageManager`](https://github.com/newlandpe/LanguageManager) | PMMP `5.0.0` | Bundled `libLanguage` | Active | Global fallback scope for plugins using `libLanguage` |
 | [`ServerSelector`](https://github.com/newlandpe/ServerSelector) | PMMP `5.0.0` | `softdepend: [XAuth]`, WaterdogPE | Active | Named targets require WaterdogPE proxy |
 | [`PrometheusExporter`](https://github.com/newlandpe/PrometheusExporter) | PMMP `5.19.0` | None | Active | `load: POSTWORLD`; bind `127.0.0.1` or protect port `9100` |

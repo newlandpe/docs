@@ -10,7 +10,7 @@ flowchart LR
     XAuth -->|"PlayerAuthenticateEvent / FailedEvent"| LN["LoginNotify"]
     LN -->|"SendNotificationEvent"| BM
     XAuth -->|"PlayerAuthenticateEvent"| SS["ServerSelector (WaterdogPE)"]
-    XAuth -.->|"Legacy v1 API only!"| CL["CaptchaLogin (ImageOnMap)"]
+    XAuth <-->|"captcha_login step"| CL["CaptchaLogin (ImageOnMap)"]
 ```
 
 ## Overview
@@ -19,7 +19,7 @@ flowchart LR
 | --- | --- | --- | --- |
 | [`BindingManager`](binding-manager.md) | `5.0.0` | `softdepend: [XAuth]` | Active |
 | [`LoginNotify`](login-notify.md) | `5.0.0` | `depend: [BindingManager]`, `softdepend: [XAuth]` | Active |
-| [`CaptchaLogin`](captcha-login.md) | `5.0.0` | `depend: [ImageOnMap, XAuth]`, PHP `gd` | Legacy API (`Luthfi\XAuth`) |
+| [`CaptchaLogin`](captcha-login.md) | `5.0.0` | `depend: [ImageOnMap, XAuth]`, PHP `gd` | Active |
 | [`LanguageManager`](language-manager.md) | `5.0.0` | Bundled `libLanguage` | Active |
 | [`ServerSelector`](server-selector.md) | `5.0.0` | `softdepend: [XAuth]`, WaterdogPE | Active |
 | [`PrometheusExporter`](prometheus-exporter.md) | `5.19.0` | None (`load: POSTWORLD`) | Active |

@@ -3,10 +3,19 @@
 Displays a map-based image captcha in a player's hand during login (powered by `ImageOnMap` and `tarunk04`'s captcha generator).
 
 - **Repository:** [newlandpe/CaptchaLogin](https://github.com/newlandpe/CaptchaLogin)
-- **Requirements:** PocketMine-MP API `5.0.0`, `ImageOnMap`, `XAuth`, **PHP `gd` extension** (plus FreeType when `use-freetype: true`)
+- **Requirements:** PocketMine-MP API `5.0.0`, `ImageOnMap`, `XAuth` v2 (`xauth-pmmp`), **PHP `gd` extension** (plus FreeType when `use-freetype: true`)
 
-!!! danger "Legacy XAuth v1.x API only"
-    `CaptchaLogin` currently imports `Luthfi\XAuth\*` (XAuth v1.x) and has **not** yet been ported to `xauth-pmmp` v2.0 (`Newlandpe\XAuth`). It will not hook into `xauth-pmmp` v2 until updated.
+## `xauthd.toml` Setup
+
+`CaptchaLogin` registers the custom `captcha_login` step via `XAuthAPI`. Add it to `register_chain` and/or `login_chain`:
+
+```toml
+[auth_flow]
+register_chain = ["captcha_login", "register"]
+login_chain = ["password", "captcha_login"]
+```
+
+Ensure `session.login-timeout` in `plugin_data/XAuth/config.yml` is at least `captcha-timeout-seconds`.
 
 ## Prerequisites Check
 
@@ -34,8 +43,8 @@ If `imagettftext` is `false`, set `use-freetype: false` in `config.yml` or insta
 | `captcha-failure-action` | `"kick"` | `"kick"` or `"regenerate_captcha"`. |
 | `captcha-display-mode` | `"always"` | `"always"`, `"unregistered_only"`, `"on_failed_login"`, `"on_ip_change"`, `"permission_based"`. |
 | `failed-login-attempts-threshold` | `3` | Threshold for `on_failed_login`. |
-| `force-captcha-on-failure` | `true` | Pause XAuth kick timer and trigger captcha immediately on threshold. |
-| `restart-xauth-kick-timer` | `true` | Restart XAuth kick timer after solving forced captcha. |
+| `force-captcha-on-failure` | `true` | Trigger captcha immediately on threshold (note: XAuth v2 does not pause its kick timer or dismiss open forms from plugins). |
+| `restart-xauth-kick-timer` | `true` | Legacy setting kept for compatibility (unused with XAuth v2). |
 
 ## Permissions
 

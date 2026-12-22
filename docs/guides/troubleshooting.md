@@ -21,7 +21,6 @@ Quick symptom → cause → fix guide across the NewLand Games stack.
 | --- | --- | --- |
 | `BindingManager` drops/duplicates Telegram updates | Multiple servers polling the same bot token | Run polling on **one** server instance per token (e.g., `lobby-1`). |
 | `CaptchaLogin` disables itself on startup | Missing PHP `gd` extension or FreeType (`imagettftext`) | Verify with `php -r "var_dump(extension_loaded('gd'), function_exists('imagettftext'));"`, or set `use-freetype: false`. |
-| `CaptchaLogin` fails to hook `XAuth` v2 | Imports legacy `Luthfi\XAuth\*` v1 API | Requires XAuth v1.x until ported to `xauth-pmmp` v2.0. |
 | `AdvancedInventory` won't load on PMMP 5 | Targets `api: 4.0.0` | Requires PMMP 4.x or an API 5 update. |
 | `LoginNotify` sends broken/no Telegram messages | Unsupported HTML tag in `messages.*` template | Stick to `<b>`, `<i>`, `<u>`, `<s>`, `<code>`, `<pre>`, `<a>`. |
 | All players appear to share one IP | Missing proxy IP forwarding | Enable `waterdog-fix` and confirm proxy configuration. |

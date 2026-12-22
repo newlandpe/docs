@@ -23,7 +23,7 @@ Check every XAuth add-on before upgrading a live server:
 | `LoginNotify` | Yes | Listens to `xauth-pmmp` v2 events via `BindingManager` |
 | `ServerSelector` | Yes | Checks auth state / delays selector item until `PlayerAuthenticateEvent` |
 | All 7 `xauth-scope-*` bridges | Yes | Built for v2 `ScopePlugin` + `FetchScopesEvent` |
-| `CaptchaLogin` | **No** | Still imports `Luthfi\XAuth\*` (v1.x API) |
+| `CaptchaLogin` | Yes | Registers `captcha_login` step via `XAuthAPI`; add to `xauthd.toml` `[auth_flow]` |
 | `XAuthConnect` | **No (Archived)** | Replaced by `xauthd` HTTP server |
 
 ## Upgrade Checklist
