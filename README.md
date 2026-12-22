@@ -43,4 +43,4 @@ Your contributions are greatly appreciated!
 
 ## License
 
-Documentation content is licensed under [CC0 1.0 Universal](LICENSE).
+The content of this documentation is licensed under the CC0 1.0 Universal. See the [LICENSE](LICENSE) file for details.
