@@ -24,9 +24,9 @@ sequenceDiagram
 2. **Omit empty answers:** Game servers that resolve none of the requested scopes **must not** send an empty `SCOPE_DATA_RESPONSE` (handled automatically by `ScopePlugin`).
 3. **Timeout budget:** Plugins enforce a **2.5s** deadline so answers fit inside `xauthd`'s **3s** HTTP wait.
 4. **Watch for overlapping defaults:**
-   - All economy bridges default to `economy` / `economy:balance` (and `economy:position` on BedrockEconomy & SimpleEconomy).
-   - Both `PurePerms` and `RankSystem` default to `ranks`, `rank`, `permissions`.
-   - If two conflicting bridges run on the same network, rename keys in `config.yml` (for example `survival:economy` and `lobby:ranks`).
+    - All economy bridges default to `economy` / `economy:balance` (and `economy:position` on BedrockEconomy & SimpleEconomy).
+    - Both `PurePerms` and `RankSystem` default to `ranks`, `rank`, `permissions`.
+    - If two conflicting bridges run on the same network, rename keys in `config.yml` (for example `survival:economy` and `lobby:ranks`).
 
 ## Available Scope Bridges (PocketMine-MP 5 / Axolotl-PM 5)
 
