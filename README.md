@@ -28,10 +28,16 @@ mkdocs build
 
 ## Contributing
 
-1. Fork this repository and create a branch.
-2. Add or edit Markdown files inside `docs/`.
-3. Update `nav` in `mkdocs.yml` if you add new pages.
-4. Open a pull request.
+To contribute to the documentation, please follow these steps:
+
+1. Fork this repository
+2. Create a new branch (`git checkout -b docs/your-new-article`)
+3. Create a new `.md` file inside the `docs/` directory
+4. Add a reference to your new article in the `nav` section of `mkdocs.yml`
+5. Commit and push your changes
+6. Open a Pull Request
+
+Your contributions are greatly appreciated!
 
 ## License
 
