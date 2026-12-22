@@ -39,11 +39,11 @@ This site is organized into six top-level tabs:
 | Section | Coverage | Status |
 | --- | --- | --- |
 | **Home** | Overview, role-based entry points, compatibility matrix | Live |
-| **XAuth Ecosystem** | `xauthd`, `xauth-pmmp`, `xauth-java`, 7 scope bridges, OAuth2/OIDC, SDKs, RPC spec, developer APIs | In progress (Phase 1) |
-| **Server Plugins** | `BindingManager`, `LoginNotify`, `CaptchaLogin`, `LanguageManager`, `ServerSelector`, `PrometheusExporter`, `AdvancedInventory`, `WebAuth` | Planned (Phase 2–3) |
-| **ChostPulse** | Stateless push-model monitoring, Cloudflare/Vercel/Netlify backend, PMMP & Bukkit plugins, badges | Planned (Phase 3) |
-| **Developers & Virions** | `libLanguage`, `libAsyncHttp`, `php-jwt-virion`, `xauth-captcha`, `pmmp-phar-action`, `newland-rp` | Planned (Phase 4) |
-| **Guides & Ops** | Security hardening, proxy topologies (WaterdogPE / Velocity), secure lobby stack, troubleshooting | Planned (Phase 2) |
+| **XAuth Ecosystem** | `xauthd`, `xauth-pmmp`, `xauth-java`, 7 scope bridges, OAuth2/OIDC, SDKs, RPC spec, developer APIs | Live |
+| **Server Plugins** | `BindingManager`, `LoginNotify`, `CaptchaLogin`, `LanguageManager`, `ServerSelector`, `PrometheusExporter`, `AdvancedInventory`, `WebAuth` | Live |
+| **ChostPulse** | Stateless push-model monitoring, Cloudflare/Vercel/Netlify backend, PMMP & Bukkit plugins, badges | Live |
+| **Developers & Virions** | `libLanguage`, `libAsyncHttp`, `php-jwt-virion`, `xauth-captcha`, `pmmp-phar-action`, `newland-rp` | Live |
+| **Guides & Ops** | Security hardening, proxy topologies (WaterdogPE), secure lobby stack, troubleshooting | Live |
 
 ## Support & Source Code
 

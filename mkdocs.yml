@@ -113,6 +113,11 @@ nav:
     - xauth-captcha: developers/xauth-captcha.md
     - pmmp-phar-action: developers/pmmp-phar-action.md
     - newland-rp: developers/newland-rp.md
+  - Guides & Ops:
+    - Security Hardening: guides/security-hardening.md
+    - Proxy & Multi-Server Topology: guides/proxy-topology.md
+    - Secure Lobby Stack: guides/stacks/secure-lobby.md
+    - Troubleshooting: guides/troubleshooting.md
 
 markdown_extensions:
   - admonition
