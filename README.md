@@ -1,5 +1,7 @@
 # NewLand Games Documentation
 
+[![Deploy MkDocs](https://github.com/newlandpe/docs/actions/workflows/mkdocs.yml/badge.svg)](https://github.com/newlandpe/docs/actions/workflows/mkdocs.yml)
+
 Unified documentation for all [NewLand Games](https://github.com/newlandpe) open-source plugins, libraries, and tools, built with [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/).
 
 This repository replaces the archived `newlandpe/xauth-docs` and `newlandpe/nextjs-xauth-site` repositories.
