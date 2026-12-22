@@ -58,6 +58,10 @@ nav:
       - Auth Flows: xauth/daemon/auth-flows.md
       - Web Server & Templates: xauth/daemon/web-templates.md
       - Cluster Mode (Redis): xauth/daemon/clustering.md
+    - Game Clients:
+      - PocketMine-MP (xauth-pmmp): xauth/clients/pmmp.md
+      - Java / Nukkit (xauth-java): xauth/clients/java.md
+      - Client Config Reference: xauth/clients/config-reference.md
     - Migration (v1 to v2): xauth/migration.md
 
 markdown_extensions:
