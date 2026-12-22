@@ -4,7 +4,7 @@
 
 ```toml
 [auth_flow]
-register_chain = ["captcha", "register"]
+register_chain = ["register"]
 login_chain = ["password", "totp"]
 max_attempts_per_step = 3
 ```

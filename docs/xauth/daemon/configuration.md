@@ -99,7 +99,7 @@ Enables horizontal clustering via Redis Pub/Sub `MessageBus`. See [Cluster Mode]
 
 | Key | Default | Description |
 | --- | --- | --- |
-| `register_chain` | `["captcha", "register"]` | Ordered step list for unregistered players. |
+| `register_chain` | `["register"]` | Ordered step list for unregistered players. |
 | `login_chain` | `["password", "totp"]` | Ordered step list for registered players. |
 | `max_attempts_per_step` | `3` | Failed attempts allowed per step before kicking the player. |
 

@@ -7,7 +7,7 @@ Quick symptom → cause → fix guide across the NewLand Games stack.
 | Symptom | Likely Cause | Fix |
 | --- | --- | --- |
 | `xauthd` panics immediately on startup | Missing `[web].templates_dir` | Create `templates/` with `login.html` and `consent.html` before starting. |
-| Players kicked right after login/register | Unhandled step in `register_chain` / `login_chain` (e.g., default `"captcha"` without a handler) | Remove the step from `xauthd.toml` or install a plugin registering it (keep `auto_complete_unhandled_steps: false` in prod). |
+| Players kicked right after login/register | Unhandled step in `register_chain` / `login_chain` (e.g., custom `"captcha"` without a handler) | Remove the step from `xauthd.toml` or install a plugin registering it (keep `auto_complete_unhandled_steps: false` in prod). |
 | Players kicked while confirming Telegram 2FA | `XAuth` `session.login-timeout` is shorter than `BindingManager` `2fa-timeout-seconds` | Raise `session.login-timeout` to match or exceed `2fa-timeout-seconds`. |
 | Changing `xauthd.*` in `config.yml` has no effect | `/xauth reload` does not reopen the NDJSON-RPC socket | Restart the game server after editing `xauthd.*` settings. |
 | `GET /user` misses custom scopes or returns wrong server's data | 3s `FETCH_SCOPES` timeout or overlapping default scope names | Check plugin DB latency (`< 2.5s`), ensure servers omit empty responses, and rename colliding scope keys in `config.yml`. |

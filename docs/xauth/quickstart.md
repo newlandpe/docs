@@ -33,9 +33,6 @@ register_chain = ["register"]
 login_chain = ["password"]
 ```
 
-!!! tip "Start with simple chains"
-    `xauthd.example.toml` ships with `register_chain = ["captcha", "register"]` and `login_chain = ["password", "totp"]`. Remove `"captcha"` if you do not have a game-side handler registered yet (otherwise players will be kicked unless `auto_complete_unhandled_steps: true`).
-
 Validate config and start:
 
 ```bash
