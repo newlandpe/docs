@@ -79,6 +79,12 @@ nav:
       - PHP Demo Client: xauth/oauth2/php-demo.md
       - Discord Linked Roles Bot: xauth/oauth2/discord-bot.md
       - NamelessMC Module: xauth/oauth2/namelessmc.md
+    - Developer Reference:
+      - NDJSON-RPC Protocol: xauth/developers/rpc-protocol.md
+      - Custom Auth Steps: xauth/developers/custom-steps.md
+      - Custom Dynamic Scopes: xauth/developers/custom-scopes.md
+      - PMMP API & Events: xauth/developers/pmmp-api.md
+      - Java API & Events: xauth/developers/java-api.md
     - Migration (v1 to v2): xauth/migration.md
 
 markdown_extensions:
