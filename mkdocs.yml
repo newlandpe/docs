@@ -105,6 +105,14 @@ nav:
     - API Reference: chost-pulse/api.md
     - SVG Badges: chost-pulse/badges.md
     - Security & Privacy: chost-pulse/security.md
+  - Developers & Virions:
+    - Overview: developers/index.md
+    - libLanguage: developers/lib-language.md
+    - libAsyncHttp: developers/lib-async-http.md
+    - php-jwt-virion: developers/php-jwt-virion.md
+    - xauth-captcha: developers/xauth-captcha.md
+    - pmmp-phar-action: developers/pmmp-phar-action.md
+    - newland-rp: developers/newland-rp.md
 
 markdown_extensions:
   - admonition
