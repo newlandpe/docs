@@ -9,7 +9,7 @@ Non-blocking async heartbeat bridge for PocketMine-MP (`HeartbeatTask` over cURL
 
 1. Drop `ChostPulse.phar` into `plugins/`.
 2. Start the server once to generate `plugin_data/ChostPulse/config.yml` and your unique `sk_live_` token.
-3. Point `api_url` to your deployed [`chost-pulse-worker`](deployment.md) endpoint (`https://your-domain.com/api/heartbeat`).
+3. Point `api_url` to your deployed [`chost-pulse-worker`](../deployment.md) endpoint (`https://your-domain.com/api/heartbeat`).
 4. Restart the server and copy your `srv_pub_` Public ID from the console logs.
 
 ## Configuration (`plugin_data/ChostPulse/config.yml`)
