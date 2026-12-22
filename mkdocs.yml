@@ -71,6 +71,14 @@ nav:
       - PurePerms: xauth/scopes/pureperms.md
       - RankSystem: xauth/scopes/ranksystem.md
       - SimpleEconomy: xauth/scopes/simpleeconomy.md
+    - OAuth 2.0 & OIDC:
+      - Overview: xauth/oauth2/overview.md
+      - HTTP API Reference: xauth/oauth2/http-api.md
+      - Node.js SDK (js-xauthconnect): xauth/oauth2/js-sdk.md
+      - PHP SDK (oauth2-xauthconnect): xauth/oauth2/php-league.md
+      - PHP Demo Client: xauth/oauth2/php-demo.md
+      - Discord Linked Roles Bot: xauth/oauth2/discord-bot.md
+      - NamelessMC Module: xauth/oauth2/namelessmc.md
     - Migration (v1 to v2): xauth/migration.md
 
 markdown_extensions:
