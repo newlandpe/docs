@@ -96,6 +96,15 @@ nav:
     - PrometheusExporter: plugins/prometheus-exporter.md
     - AdvancedInventory: plugins/advanced-inventory.md
     - WebAuth (PoC): plugins/web-auth.md
+  - ChostPulse:
+    - Overview: chost-pulse/index.md
+    - Deployment: chost-pulse/deployment.md
+    - Plugins:
+      - PocketMine-MP: chost-pulse/plugins/pocketmine.md
+      - Bukkit / Spigot: chost-pulse/plugins/bukkit.md
+    - API Reference: chost-pulse/api.md
+    - SVG Badges: chost-pulse/badges.md
+    - Security & Privacy: chost-pulse/security.md
 
 markdown_extensions:
   - admonition
