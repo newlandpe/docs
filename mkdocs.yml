@@ -45,7 +45,9 @@ theme:
         name: Switch to system preference
 
 nav:
-  - Home: index.md
+  - Home:
+    - Overview: index.md
+    - Compatibility Matrix: compatibility.md
 
 markdown_extensions:
   - admonition
