@@ -48,6 +48,10 @@ nav:
   - Home:
     - Overview: index.md
     - Compatibility Matrix: compatibility.md
+  - XAuth Ecosystem:
+    - Overview: xauth/index.md
+    - Quickstart: xauth/quickstart.md
+    - Migration (v1 to v2): xauth/migration.md
 
 markdown_extensions:
   - admonition
