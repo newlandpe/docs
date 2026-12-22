@@ -62,6 +62,15 @@ nav:
       - PocketMine-MP (xauth-pmmp): xauth/clients/pmmp.md
       - Java / Nukkit (xauth-java): xauth/clients/java.md
       - Client Config Reference: xauth/clients/config-reference.md
+    - Dynamic Scopes:
+      - Overview: xauth/scopes/index.md
+      - BedrockEconomy: xauth/scopes/bedrockeconomy.md
+      - EconomyAPI: xauth/scopes/economyapi.md
+      - PiggyFactions: xauth/scopes/piggyfactions.md
+      - PlayedTime: xauth/scopes/playedtime.md
+      - PurePerms: xauth/scopes/pureperms.md
+      - RankSystem: xauth/scopes/ranksystem.md
+      - SimpleEconomy: xauth/scopes/simpleeconomy.md
     - Migration (v1 to v2): xauth/migration.md
 
 markdown_extensions:
